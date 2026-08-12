@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+    />
+
+    <!-- link css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <input type="text" placeholder="0" id="calc-bar" readonly />
+
+      <div id="keybord">
+        <!-- First Row -->
+        <button class="box AC">AC</button>
+        <button class="box">( )</button>
+        <button class="box operator">%</button>
+        <button class="box operator" data-value="/">
+          <i class="fa-solid fa-divide"></i>
+        </button>
+
+        <!-- Second Row -->
+        <button class="box">7</button>
+        <button class="box">8</button>
+        <button class="box">9</button>
+        <button class="box operator" data-value="*">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Third Row -->
+        <button class="box">4</button>
+        <button class="box">5</button>
+        <button class="box">6</button>
+        <button class="box operator" data-value="-">
+          <i class="fa-solid fa-minus"></i>
+        </button>
+
+        <!-- Fourth Row -->
+        <button class="box">1</button>
+        <button class="box">2</button>
+        <button class="box">3</button>
+        <button class="box Plus" data-value="+">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+
+        <!-- Fifth Row -->
+        <button class="box">0</button>
+        <button class="box">.</button>
+
+        <button class="box Del">
+          <i class="fa-solid fa-delete-left"></i>
+        </button>
+
+        <button class="box Equal">
+          <i class="fa-solid fa-equals"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- link js-->
+    <script src="app.js"></script>
+  </body>
+</html>
